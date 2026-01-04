@@ -1,0 +1,46 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <math.h>
+
+
+int main() {
+  system("cls");
+  //INPUT - @STUDENT:ADD YOUR CODE FOR INPUT HERE:
+
+  
+  	int a;
+  	int i; 
+	scanf("%d", &a);
+	double n;
+	for(i=0;i<100;i++){
+		if(n == log(2, a)) {
+	printf("%d is not a power of 2", a);
+	}else{
+	printf("%d", n);
+	}
+	}
+	
+	printf("\nOUTPUT:\n");
+	
+  
+  
+  
+  // Fixed Do not edit anything here.
+  printf("\nOUTPUT:\n");
+  //@STUDENT: WRITE YOUR OUTPUT HERE:
+
+
+
+
+	
+
+
+
+  
+  
+  //--FIXED PART - DO NOT EDIT ANY THINGS HERE
+  printf("\n");
+  system ("pause");
+  return(0);
+}
